@@ -1,0 +1,12 @@
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+swerve_core\port.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+swerve_core\port.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+swerve_core\port.o: ../Core/Inc/FreeRTOSConfig.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+swerve_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
